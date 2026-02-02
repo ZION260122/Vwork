@@ -1,0 +1,97 @@
+:root {
+    --pink: #ffc2d1;
+    --dark-pink: #fb6f92;
+    --cream: #fff5f5;
+    --lavender: #f0e6ff;
+    --text: #4a4a4a;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--cream);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    overflow: hidden;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(251, 111, 146, 0.2);
+    max-width: 420px;
+    width: 90%;
+    text-align: center;
+    z-index: 10;
+}
+
+#phase2, #phase3, #success { display: none; }
+
+h1 { color: var(--dark-pink); font-size: 1.5rem; margin-bottom: 10px; }
+
+.emoji { font-size: 50px; }
+
+.letter-content {
+    color: var(--text);
+    line-height: 1.6;
+    text-align: left;
+    height: 300px; /* Adjust this to fit your screen */
+    overflow-y: auto;
+    padding: 15px;
+    background: #fffafa;
+    border-radius: 15px;
+    font-size: 0.95rem;
+    white-space: pre-wrap;
+    border-left: 4px solid var(--pink);
+    margin-bottom: 15px;
+}
+
+/* Custom Scrollbar */
+.letter-content::-webkit-scrollbar { width: 5px; }
+.letter-content::-webkit-scrollbar-thumb { background: var(--pink); border-radius: 10px; }
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    position: relative;
+    min-height: 50px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.primary-btn { background-color: var(--pink); color: white; }
+.primary-btn:hover { background-color: var(--dark-pink); }
+
+#noBtn {
+    background-color: var(--lavender);
+    color: #888;
+    transition: left 0.3s ease, top 0.3s ease;
+}
+
+.success-title { font-size: 3rem; color: #fb6f92; }
+.success-msg { color: #4a4a4a; font-size: 1.2rem; }
+.emoji-large { font-size: 100px; }
+
+.heart {
+    position: fixed;
+    color: var(--dark-pink);
+    animation: floatUp 3s linear forwards;
+    z-index: 5;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-100vh); opacity: 0; }
+}
